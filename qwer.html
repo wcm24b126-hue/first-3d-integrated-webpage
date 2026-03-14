@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Scene | Spline Viewer</title>
+    <style>
+        /* 1. Remove all default browser spacing */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* Prevents scrollbars */
+            background-color: #000; /* Keeps it clean while loading */
+        }
+
+        /* 2. Make the viewer fill the entire screen */
+        spline-viewer {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.69/build/spline-viewer.js"></script>
+
+    <spline-viewer url="https://prod.spline.design/fdEgwp74RMe0QFcf/scene.splinecode"></spline-viewer>
+
+</body>
+</html>
